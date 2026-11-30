@@ -73,5 +73,4 @@ If you find the SqLinear helpful in your research, please consider to star this 
 We thank [PatchSTG](https://github.com/LMissher/PatchSTG), [BasicTS](https://github.com/GestaltCogTeam/BasicTS), and [FaST](https://github.com/yijizhao/FaST) for making their implementations and experiment tools available.
 
 ## License
-
-Original SqLinear code and the included BasicTS code are covered by the [Apache License 2.0](LICENSE). PatchSTG code is covered by its [MIT license](licenses/PatchSTG.txt).
+This project is licensed under the [Apache License 2.0](LICENSE).
